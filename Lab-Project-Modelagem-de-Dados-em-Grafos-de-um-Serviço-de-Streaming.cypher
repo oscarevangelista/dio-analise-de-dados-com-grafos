@@ -1,0 +1,2 @@
+MATCH path0 = (n5:Genre)<-[:IN_GENRE]-(n1:Movie)<-[:DIRECTED]-(:Director)-[:DIRECTED]->(n2:Series)<-[:WATCHED {rating: ""}]-(:User)-[:WATCHED {rating: ""}]->(n1)<-[:ACTED_IN]-(:Actor)-[:ACTED_IN]->(n2)-[:IN_GENRE]->(n5)
+RETURN path0
